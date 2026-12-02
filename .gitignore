@@ -1,5 +1,6 @@
 # Ignore compiled executables anywhere
 *.exe
+*.pdb
 
 # Ignore object files
 *.o
